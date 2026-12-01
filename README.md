@@ -1,10 +1,22 @@
+<p align="center">
+  <a href="https://harperz9.github.io/">
+    <img src="docs/media/banner-workspace.svg" alt="Workspace: Reusable workspace guidance and unified architecture map for HarperZ9." width="100%">
+  </a>
+</p>
+
+<p align="center">
+  Part of the <a href="https://harperz9.github.io/">HarperZ9 five-flagship ecosystem</a> |
+  Flagship: <a href="https://harperz9.github.io/">harperz9.github.io</a> |
+  <a href="docs/media/ecosystem-plate.svg">Ecosystem architecture plate</a>
+</p>
+
 # Workspace guidance
 
 This repository publishes reusable workspace guidance and the unified architecture map for Zain Dana Harper's five-flagship ecosystem ([harperz9.github.io](https://harperz9.github.io/)). An operator may keep additional private instructions and ownership records locally; this public copy does not replace them or authorize an action. A session rooted here inherits this layer subject to its actual instruction hierarchy, and each project is its own standalone repository with its own instructions and verification gates.
 
 <p align="center">
   <a href="https://harperz9.github.io/">
-    <img src="https://raw.githubusercontent.com/HarperZ9/HarperZ9/main/docs/media/ecosystem-plate.svg" alt="Unified 5-Flagship Ecosystem Architecture: BuildLang 2.0.0, The Playground (Superframe), The Flywheel, The Commons (CMMNS), and harperz9.github.io" width="100%">
+    <img src="docs/media/ecosystem-plate.svg" alt="Unified 5-Flagship Ecosystem Architecture: BuildLang 2.0.0, The Playground (Superframe), The Flywheel, The Commons (CMMNS), and harperz9.github.io" width="100%">
   </a>
 </p>
 
